@@ -104,4 +104,4 @@ async def check(ctx):
 
 
 
-bot.run("MTUyNjI4OTc3NzE5NDY5NjgxNg.GmAb7r.VhcFZEm9peTvzST_T4jkJDtSIOiY4SUpvJry5M")
+bot.run("token")
