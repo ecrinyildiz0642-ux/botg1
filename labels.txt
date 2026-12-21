@@ -1,0 +1,9 @@
+0 Güvercin
+1 Serçe
+2 Flamingo
+3 Horoz
+4 Tavuk
+5 Kaz
+6 Martı
+7 Albatros
+8 Saksağan
